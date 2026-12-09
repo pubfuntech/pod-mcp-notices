@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "packages": {
+    "pod_mcp": {"latest": "0.13.0", "required": "0.13.0"},
+    "engine": {"latest": "0.37.7", "required": "0.37.7"}
+  },
+  "update": {
+    "ja": "新しい版の入れ方は、配布元の案内に従ってください。",
+    "en": "To update, follow the instructions from where you got this MCP."
+  },
+  "notes_url": null,
+  "services": {
+    "gateway": {
+      "status": "preparing",
+      "message": {
+        "ja": "PUBFUN の出版申請と納品の API は準備中です。いまは、このMCPで本文と表紙の PDF を作って確かめるところまでができます。",
+        "en": "PUBFUN's API for publication applications and delivery is in preparation. For now, this MCP lets you make and check the interior and cover PDFs."
+      },
+      "docs_url": null
+    }
+  }
+}
