@@ -1,9 +1,9 @@
 {
   "format": 1,
   "packages": {
-    "pod_mcp": {"latest": "0.14.0", "required": "0.13.0"},
-    "engine": {"latest": "0.37.10", "required": "0.37.7"}
-  },
+    "pod_mcp": {"latest": "0.15.2", "required": "0.13.0"},
+    "engine": {"latest": "0.38.1", "required": "0.37.7"}
+      },
   "update": {
     "ja": "新しい版の入れ方は、配布元の案内に従ってください。",
     "en": "To update, follow the instructions from where you got this MCP."
